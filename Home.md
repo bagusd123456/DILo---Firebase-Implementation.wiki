@@ -1,4 +1,4 @@
-### Technical Design Document
-###  [Incremental Game – BiteCoin Simulator]
+**Technical Design Document**
+**[Incremental Game – BiteCoin Simulator]**
 
-### Bagus Darmawan Putra
+**Bagus Darmawan Putra**
